@@ -1,0 +1,9 @@
+event_id,date,location,zipcode,severity,precipitation_mm,river_1_avg_level_m,river_2_avg_level_m,critical_sensors,warning_sensors,outcome,damage_level
+FLOOD-2023-001,2023-03-15,Northern Valley,11375,4,115,5.2,4.8,1,3,flooding,moderate
+FLOOD-2023-042,2023-06-22,Northern Valley,11375,5,145,6.1,5.5,2,4,severe_flooding,high
+FLOOD-2022-018,2022-08-10,Northern Valley,11375,3,85,4.2,3.9,0,2,minor_flooding,low
+FLOOD-2023-089,2023-09-30,Northern Valley,11375,4,122,5.5,5.0,1,4,flooding,moderate
+FLOOD-2022-055,2022-11-12,Northern Valley,11375,2,55,3.1,2.8,0,1,no_flooding,none
+FLOOD-2024-012,2024-01-20,Northern Valley,11375,4,118,5.3,4.9,1,3,flooding,moderate
+FLOOD-2024-033,2024-04-08,Northern Valley,11375,5,152,6.3,5.8,2,4,severe_flooding,high
+
